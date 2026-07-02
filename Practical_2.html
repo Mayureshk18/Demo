@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Virat Kohli Stats Page</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            text-align: center;
+        }
+
+        .container {
+            width: 80%;
+            margin: auto;
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px gray;
+        }
+
+        img {
+            border-radius: 10px;
+            margin: 15px 0;
+        }
+
+        table {
+            border-collapse: collapse;
+            margin: auto;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 10px 15px;
+        }
+
+        th {
+            background-color: #333;
+            color: white;
+        }
+
+        .nested th {
+            background-color: #555;
+        }
+
+        a {
+        }
+
+        a:hover {
+            background: #005fa3;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Virat Kohli - Cricket Stats</h1>
+
+    <!-- Image -->
+    <img src="https://upload.wikimedia.org/wikipedia/commons/7/7e/Virat_Kohli.jpg" 
+         width="250" 
+         alt="Virat Kohli">
+
+    <br>
+
+    <!-- Hyperlink -->
+    <a href="https://www.bcci.tv/players/164/virat-kohli" target="_blank">
+        Visit Official Profile
+    </a>
+
+    <br><br>
+
+    <!-- Main Table -->
+    <table>
+        <tr>
+            <th>Format</th>
+            <th>Matches</th>
+            <th>Runs</th>
+            <th>Detailed Stats</th>
+        </tr>
+
+        <tr>
+            <td>Test</td>
+            <td>113</td>
+            <td>8848</td>
+
+            <!-- Nested Table -->
+            <td>
+                <table class="nested">
+                    <tr>
+                        <th>100s</th>
+                        <th>50s</th>
+                        <th>Average</th>
+                    </tr>
+                    <tr>
+                        <td>29</td>
+                        <td>30</td>
+                        <td>49.1</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td>ODI</td>
+            <td>292</td>
+            <td>13848</td>
+            <td>
+                <table class="nested">
+                    <tr>
+                        <th>100s</th>
+                        <th>50s</th>
+                        <th>Average</th>
+                    </tr>
+                    <tr>
+                        <td>50</td>
+                        <td>72</td>
+                        <td>58.7</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+
+        <tr>
+            <td>T20</td>
+            <td>115</td>
+            <td>4008</td>
+            <td>
+                <table class="nested">
+                    <tr>
+                        <th>50s</th>
+                        <th>Strike Rate</th>
+                    </tr>
+                    <tr>
+                        <td>37</td>
+                        <td>137+</td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>
+
+</div>
+
+</body>
+</html>
